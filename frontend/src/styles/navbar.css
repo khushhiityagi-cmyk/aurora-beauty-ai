@@ -1,0 +1,150 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  background: rgba(255, 248, 246, 0.95);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #f5d8e4;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+}
+
+.navbar-brand a{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-size:28px;
+  font-weight:700;
+  color:#c76b98;
+  text-decoration:none;
+}
+
+.navbar-brand img{
+  transition:.3s;
+}
+
+.navbar-brand img:hover{
+  transform:rotate(-5deg) scale(1.08);
+}
+
+.navbar-links{
+  display:flex;
+  align-items:center;
+  gap:30px;
+  list-style:none;
+}
+
+.navbar-links a{
+  text-decoration:none;
+  color:#444;
+  font-weight:500;
+  transition:.3s;
+  position:relative;
+}
+
+.navbar-links a:hover{
+  color:#c76b98;
+}
+
+.navbar-links a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  width:0;
+  height:2px;
+  background:#e98aa8;
+  transition:.3s;
+}
+
+.navbar-links a:hover::after{
+  width:100%;
+}
+
+.btn-logout{
+  background:#e98aa8;
+  color:white;
+  border:none;
+  padding:10px 18px;
+  border-radius:30px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.btn-logout:hover{
+  background:#c76b98;
+  transform:translateY(-2px);
+}
+
+@media(max-width:768px){
+
+.navbar{
+padding:15px 20px;
+flex-direction:column;
+}
+
+.navbar-links{
+flex-wrap:wrap;
+justify-content:center;
+gap:18px;
+}
+.cart-count{
+  background:#e98aa8;
+  color:white;
+  padding:2px 8px;
+  border-radius:50px;
+  font-size:12px;
+  margin-left:6px;
+  font-weight:600;
+}
+.wishlist-link{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  font-weight:500;
+}
+
+.wishlist-link:hover{
+  color:#e98aa8;
+}
+.logo{
+  width:48px;
+  height:48px;
+  border-radius:12px;
+  object-fit:cover;
+}
+
+.brand-text h2{
+  margin:0;
+  color:#c76b98;
+  font-size:24px;
+  line-height:1;
+}
+
+.brand-text span{
+  font-size:11px;
+  letter-spacing:4px;
+  color:#777;
+}
+
+.navbar-brand a{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  text-decoration:none;
+}
+.brand-name{
+    font-size:28px;
+    font-weight:700;
+    color:#c76b98;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    text-decoration:none;
+}
+
+}

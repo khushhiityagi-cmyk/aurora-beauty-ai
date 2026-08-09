@@ -1,0 +1,176 @@
+.order-details-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  color: #222;
+}
+
+
+.order-details-container * {
+  color: #222;
+}
+
+
+.back-orders {
+  color: #e54878 !important;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+
+.order-details-container h1 {
+  margin-top: 20px;
+  color: #222 !important;
+  font-size: 32px;
+}
+
+
+.order-details-container h2 {
+  color: #222 !important;
+  margin-top: 25px;
+}
+
+
+.order-details-container p {
+  color: #333 !important;
+  font-size: 16px;
+}
+
+
+.order-product-card {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+
+.order-product-image {
+  width:100px;
+  height:100px;
+  object-fit:cover;
+  border-radius:12px;
+  border:1px solid #ddd;
+}
+
+
+.product-info {
+  flex:1;
+}
+
+
+.product-info h3 {
+  color:#222 !important;
+  margin-bottom:10px;
+}
+
+
+.product-info p {
+  margin:6px 0;
+}
+
+
+hr {
+  border:none;
+  border-top:1px solid #f0d6dd;
+  margin:25px 0;
+}
+
+
+/* Tracking button */
+
+.track-btn {
+  margin-top:20px;
+  background:#e54878;
+  color:white !important;
+  border:none;
+  padding:12px 28px;
+  border-radius:25px;
+  font-size:16px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+
+.track-btn:hover {
+  background:#c93663;
+}
+
+
+/* Text selection fix */
+
+.order-details-container ::selection {
+  background:#f8b6c8;
+  color:#000;
+}
+
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.order-details-container{
+  margin:20px;
+  padding:20px;
+}
+
+
+.order-product-card{
+ flex-direction:column;
+ align-items:flex-start;
+}
+
+
+.order-product-image{
+ width:120px;
+ height:120px;
+}
+
+.order-details-container h1{
+ font-size:26px;
+}
+.order-details-container,
+.order-details-container * {
+  color: #000 !important;
+}
+
+
+.order-details-container a {
+  color: #000 !important;
+}
+
+
+.order-details-container .back-orders {
+  color: #e54878 !important;
+}
+
+
+.order-details-container p,
+.order-details-container h1,
+.order-details-container h2,
+.order-details-container h3,
+.order-details-container strong {
+  color: #000 !important;
+}
+.order-details-container * {
+  color: #222 !important;
+}
+
+.order-details-container h1,
+.order-details-container h2,
+.order-details-container h3,
+.order-details-container p,
+.order-details-container span,
+.order-details-container strong,
+.order-details-container div {
+  color: #222 !important;
+}
+
+.order-details-container a {
+  color: #222 !important;
+}
+}
